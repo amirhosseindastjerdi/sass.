@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "sass": "^1.102.0"
+  },
+  "name": "fg",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+  "start": "npx sass ./sass/style.scss ./style/style.css"
+  },
+  "author": "",
+  "license": "ISC"
+}
